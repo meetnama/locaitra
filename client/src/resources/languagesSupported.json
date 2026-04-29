@@ -1,0 +1,422 @@
+[
+  {
+    "Name": "Arabic",
+    "Tag": "ar",
+    "Script": "Arabic",
+    "Writing direction": "right-to-left"
+  },
+  {
+    "Name": "Arabic (Algeria)",
+    "Tag": "ar-DZ",
+    "Script": "Arabic",
+    "Writing direction": "right-to-left"
+  },
+  {
+    "Name": "Arabic (Bahrain)",
+    "Tag": "ar-BH",
+    "Script": "Arabic",
+    "Writing direction": "right-to-left"
+  },
+  {
+    "Name": "Arabic (Egypt)",
+    "Tag": "ar-EG",
+    "Script": "Arabic",
+    "Writing direction": "right-to-left"
+  },
+  {
+    "Name": "Arabic (Iraq)",
+    "Tag": "ar-IQ",
+    "Script": "Arabic",
+    "Writing direction": "right-to-left"
+  },
+  {
+    "Name": "Arabic (Israel)",
+    "Tag": "ar-IL",
+    "Script": "Arabic",
+    "Writing direction": "right-to-left"
+  },
+  {
+    "Name": "Arabic (Jordan)",
+    "Tag": "ar-JO",
+    "Script": "Arabic",
+    "Writing direction": "right-to-left"
+  },
+  {
+    "Name": "Arabic (Kuwait)",
+    "Tag": "ar-KW",
+    "Script": "Arabic",
+    "Writing direction": "right-to-left"
+  },
+  {
+    "Name": "Arabic (Lebanon)",
+    "Tag": "ar-LB",
+    "Script": "Arabic",
+    "Writing direction": "right-to-left"
+  },
+  {
+    "Name": "Arabic (Morocco)",
+    "Tag": "ar-MA",
+    "Script": "Arabic",
+    "Writing direction": "right-to-left"
+  },
+  {
+    "Name": "Arabic (Qatar)",
+    "Tag": "ar-QA",
+    "Script": "Arabic",
+    "Writing direction": "right-to-left"
+  },
+  {
+    "Name": "Arabic (Saudi Arabia)",
+    "Tag": "ar-SA",
+    "Script": "Arabic",
+    "Writing direction": "right-to-left"
+  },
+  {
+    "Name": "Arabic (Sudan)",
+    "Tag": "ar-SD",
+    "Script": "Arabic",
+    "Writing direction": "right-to-left"
+  },
+  {
+    "Name": "Arabic (UAE)",
+    "Tag": "ar-AE",
+    "Script": "Arabic",
+    "Writing direction": "right-to-left"
+  },
+
+  {
+    "Name": "Chinese (simplified)",
+    "Tag": "zh-Hans",
+    "Script": "Simplified Chinese",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "English",
+    "Tag": "en",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "English (Australia)",
+    "Tag": "en-AU",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "English (Canada)",
+    "Tag": "en-CA",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "English (India)",
+    "Tag": "en-IN",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "English (Ireland)",
+    "Tag": "en-IE",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "English (New Zealand)",
+    "Tag": "en-NZ",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "English (Philippines)",
+    "Tag": "en-PH",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "English (Singapore)",
+    "Tag": "en-SG",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "English (South Africa)",
+    "Tag": "en-ZA",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "English (United Kingdom)",
+    "Tag": "en-GB",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "English (USA)",
+    "Tag": "en-US",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "French",
+    "Tag": "fr",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "French (Belgium)",
+    "Tag": "fr-BE",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "French (Cameroon)",
+    "Tag": "fr-CM",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "French (Canada)",
+    "Tag": "fr-CA",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "French (France)",
+    "Tag": "fr-FR",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "French (Ghana)",
+    "Tag": "fr-GH",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "French (Ivory Coast)",
+    "Tag": "fr-CI",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "French (Senegal)",
+    "Tag": "fr-SN",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "French (Switzerland)",
+    "Tag": "fr-CH",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "German",
+    "Tag": "de",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "German (Austria)",
+    "Tag": "de-AT",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "German (Germany)",
+    "Tag": "de-DE",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "German (Switzerland)",
+    "Tag": "de-CH",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Greek",
+    "Tag": "el",
+    "Script": "Greek",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Czech",
+    "Tag": "cs",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Danish",
+    "Tag": "da",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Dutch",
+    "Tag": "nl",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Dutch (Netherlands)",
+    "Tag": "nl-NL",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Hungarian",
+    "Tag": "hu",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+
+  {
+    "Name": "Indonesian",
+    "Tag": "id",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+
+  {
+    "Name": "Italian",
+    "Tag": "it",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+
+  {
+    "Name": "Japanese",
+    "Tag": "ja",
+    "Script": "Japanese",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Korean",
+    "Tag": "ko",
+    "Script": "Korean",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Norwegian",
+    "Tag": "no",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Polish",
+    "Tag": "pl",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+
+  {
+    "Name": "Portuguese",
+    "Tag": "pt",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Portuguese (Brazil)",
+    "Tag": "pt-BR",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Russian",
+    "Tag": "ru",
+    "Script": "Cyrillic",
+    "Writing direction": "left-to-right"
+  },
+
+  {
+    "Name": "Spanish",
+    "Tag": "es",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Spanish (Argentina)",
+    "Tag": "es-AR",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Spanish (Chile)",
+    "Tag": "es-CL",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Spanish (Colombia)",
+    "Tag": "es-CO",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Spanish (Guatemala)",
+    "Tag": "es-GT",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Spanish (Latin America)",
+    "Tag": "es-419",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Spanish (Mexico)",
+    "Tag": "es-MX",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Spanish (Nicaragua)",
+    "Tag": "es-NI",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Spanish (Peru)",
+    "Tag": "es-PE",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Spanish (Puerto Rico)",
+    "Tag": "es-PR",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Spanish (Spain)",
+    "Tag": "es-ES",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Spanish (USA)",
+    "Tag": "es-US",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Swedish",
+    "Tag": "sv",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Thai",
+    "Tag": "th",
+    "Script": "Thai",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Turkish",
+    "Tag": "tr",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  }
+]

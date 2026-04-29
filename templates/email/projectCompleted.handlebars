@@ -1,0 +1,34 @@
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <style>
+      .center { text-align: center; } 
+      #task-button {margin-top: 10px; margin-bottom: 10px;}
+    </style>
+  </head>
+  <body>
+    <p>{{data.bodyText}}</p>
+    <p><strong>Details:</strong></p>
+    <ul>
+      <li> <strong>Project:</strong> {{data.projectName}}</li>
+      <li><strong>Pair:</strong>
+        {{data.source}}
+        >
+        {{data.targetString}}</li>
+      <li><strong>Count:</strong> {{data.volume}} /word</li>
+      <li> <strong>Service:</strong> {{data.service}}</li>
+    </ul>
+
+    <b>DTP with <a href="https://www.google.com">Mother_Company</a></b>
+    <P>You can request a DTP quotation for this project through Locaitra.</P>
+
+    <p>
+      <a
+        id="task-button"
+        href={{data.url}}
+        style="display: inline-block; background-color: #3daba6; color: white; padding: 10px 15px; text-align: center; text-decoration: none; border-radius: 4px;"
+      >Open on Locaitra</a>
+    </p>
+  </body>
+</html>

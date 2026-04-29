@@ -1,0 +1,34 @@
+#invoice-template {
+  color: black;
+  background-color: white;
+  padding-left: 50px;
+  padding-right: 50px;
+}
+
+.invoice-title {
+  text-align: right;
+}
+
+.d-flex {
+  display: flex;
+}
+
+.space-between {
+  justify-content: space-between;
+}
+
+.invoice-table {
+  width: 100%;
+}
+
+.invoice-item-th {
+  text-align: left;
+}
+
+.invoice-item-th-center {
+  text-align: left;
+}
+
+.MuiTimelineItem-missingOppositeContent:before {
+  content: none !important;
+}

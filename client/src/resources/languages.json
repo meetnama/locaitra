@@ -1,0 +1,2360 @@
+[
+  {
+    "Name": "Abkhaz",
+    "Tag": "ab",
+    "Script": "Cyrillic",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Acholi",
+    "Tag": "ach-Latn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Afar",
+    "Tag": "aa",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Afrikaans",
+    "Tag": "af",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Akan",
+    "Tag": "ak",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Albanian",
+    "Tag": "sq",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Amharic",
+    "Tag": "am",
+    "Script": "Geʽez",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Angika",
+    "Tag": "anp-Deva",
+    "Script": "Devanagari",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Arabic",
+    "Tag": "ar",
+    "Script": "Arabic",
+    "Writing direction": "right-to-left"
+  },
+  {
+    "Name": "Arabic (Algeria)",
+    "Tag": "ar-DZ",
+    "Script": "Arabic",
+    "Writing direction": "right-to-left"
+  },
+  {
+    "Name": "Arabic (Bahrain)",
+    "Tag": "ar-BH",
+    "Script": "Arabic",
+    "Writing direction": "right-to-left"
+  },
+  {
+    "Name": "Arabic (Egypt)",
+    "Tag": "ar-EG",
+    "Script": "Arabic",
+    "Writing direction": "right-to-left"
+  },
+  {
+    "Name": "Arabic (Iraq)",
+    "Tag": "ar-IQ",
+    "Script": "Arabic",
+    "Writing direction": "right-to-left"
+  },
+  {
+    "Name": "Arabic (Israel)",
+    "Tag": "ar-IL",
+    "Script": "Arabic",
+    "Writing direction": "right-to-left"
+  },
+  {
+    "Name": "Arabic (Jordan)",
+    "Tag": "ar-JO",
+    "Script": "Arabic",
+    "Writing direction": "right-to-left"
+  },
+  {
+    "Name": "Arabic (Kuwait)",
+    "Tag": "ar-KW",
+    "Script": "Arabic",
+    "Writing direction": "right-to-left"
+  },
+  {
+    "Name": "Arabic (Lebanon)",
+    "Tag": "ar-LB",
+    "Script": "Arabic",
+    "Writing direction": "right-to-left"
+  },
+  {
+    "Name": "Arabic (Morocco)",
+    "Tag": "ar-MA",
+    "Script": "Arabic",
+    "Writing direction": "right-to-left"
+  },
+  {
+    "Name": "Arabic (Qatar)",
+    "Tag": "ar-QA",
+    "Script": "Arabic",
+    "Writing direction": "right-to-left"
+  },
+  {
+    "Name": "Arabic (Saudi Arabia)",
+    "Tag": "ar-SA",
+    "Script": "Arabic",
+    "Writing direction": "right-to-left"
+  },
+  {
+    "Name": "Arabic (Sudan)",
+    "Tag": "ar-SD",
+    "Script": "Arabic",
+    "Writing direction": "right-to-left"
+  },
+  {
+    "Name": "Arabic (UAE)",
+    "Tag": "ar-AE",
+    "Script": "Arabic",
+    "Writing direction": "right-to-left"
+  },
+  {
+    "Name": "Armenian",
+    "Tag": "hy",
+    "Script": "Armenian",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Armenian (Eastern)",
+    "Tag": "hy-arevela",
+    "Script": "Armenian",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Armenian (Western)",
+    "Tag": "hy-arevmda",
+    "Script": "Armenian",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Assamese (Bengali)",
+    "Tag": "as",
+    "Script": "Bengali",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Assamese (Latin)",
+    "Tag": "as-Latn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Assyrian Neo-Aramaic",
+    "Tag": "aii",
+    "Script": "Syriac",
+    "Writing direction": "right-to-left"
+  },
+  {
+    "Name": "Australian Kriol",
+    "Tag": "rop-Latn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Avar",
+    "Tag": "av",
+    "Script": "Cyrillic",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Azerbaijani (Cyrillic)",
+    "Tag": "az-Cyrl",
+    "Script": "Cyrillic",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Azerbaijani (Latin)",
+    "Tag": "az-Latn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Balochi (Southern)",
+    "Tag": "bcc",
+    "Script": "Arabic",
+    "Writing direction": "right-to-left"
+  },
+  {
+    "Name": "Bambara",
+    "Tag": "bm",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Bashkir",
+    "Tag": "ba",
+    "Script": "Cyrillic",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Basque",
+    "Tag": "eu",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Bassa",
+    "Tag": "bsq-Latn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Beembe (Kibembe)",
+    "Tag": "beq",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Belarusian",
+    "Tag": "be",
+    "Script": "Cyrillic",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Bemba",
+    "Tag": "bem-Latn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Bengali",
+    "Tag": "bn",
+    "Script": "Bengali",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Bhojpuri",
+    "Tag": "bho-Deva",
+    "Script": "Devanagari",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Bihari",
+    "Tag": "bh",
+    "Script": "Devanagari",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Bislama",
+    "Tag": "bi-Latn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Bodo",
+    "Tag": "brx-Deva",
+    "Script": "Devanagari",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Bosnian",
+    "Tag": "bs",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Bulgarian",
+    "Tag": "bg",
+    "Script": "Cyrillic",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Bulu (Bantu)",
+    "Tag": "bum",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Burmese",
+    "Tag": "my",
+    "Script": "Burmese",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Cape Verdean Creole",
+    "Tag": "kea",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Catalan",
+    "Tag": "ca",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Cebuano",
+    "Tag": "ceb",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Central Alaskan Yupʼik",
+    "Tag": "esu",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Central-Eastern Arrernte",
+    "Tag": "aer-Latn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Chechen",
+    "Tag": "ce",
+    "Script": "Cyrillic",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Chhattisgarhi (Devanagari)",
+    "Tag": "hne-Deva",
+    "Script": "Devanagari",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Chhattisgarhi (Odia)",
+    "Tag": "hne-Orya",
+    "Script": "Odia",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Chichewa",
+    "Tag": "ny",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Chinese (Cantonese)",
+    "Tag": "yue",
+    "Script": "Traditional Chinese",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Chinese (Pinyin)",
+    "Tag": "zh-Latn-pinyin",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Chinese (simplified)",
+    "Tag": "zh-Hans",
+    "Script": "Simplified Chinese",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Chinese (simplified, Malaysia)",
+    "Tag": "zh-Hans-MY",
+    "Script": "Simplified Chinese",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Chinese (simplified, PRC)",
+    "Tag": "zh-Hans-CN",
+    "Script": "Simplified Chinese",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Chinese (simplified, Singapore)",
+    "Tag": "zh-Hans-SG",
+    "Script": "Simplified Chinese",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Chinese (traditional)",
+    "Tag": "zh-Hant",
+    "Script": "Traditional Chinese",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Chinese (traditional, Hong Kong)",
+    "Tag": "zh-Hant-HK",
+    "Script": "Traditional Chinese",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Chinese (traditional, Macau)",
+    "Tag": "zh-Hant-MO",
+    "Script": "Traditional Chinese",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Chinese (traditional, Taiwan)",
+    "Tag": "zh-Hant-TW",
+    "Script": "Traditional Chinese",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Chittagonian (Arabic)",
+    "Tag": "ctg-Arab",
+    "Script": "Arabic",
+    "Writing direction": "right-to-left"
+  },
+  {
+    "Name": "Chittagonian (Bengali)",
+    "Tag": "ctg-Beng",
+    "Script": "Bengali",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Chittagonian (Latin)",
+    "Tag": "ctg-Latn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Chokwe",
+    "Tag": "cjk-Latn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Chuj",
+    "Tag": "cac-Latn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Chuukese",
+    "Tag": "chk-Latn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Chuvash",
+    "Tag": "cv",
+    "Script": "Cyrillic",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Cook Islands Māori",
+    "Tag": "rar",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Cornish",
+    "Tag": "kw",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Croatian",
+    "Tag": "hr",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Czech",
+    "Tag": "cs",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Danish",
+    "Tag": "da",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Dholuo",
+    "Tag": "luo-Latn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Dhuwal",
+    "Tag": "dwu-Latn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Dinka",
+    "Tag": "din",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Dogri (Arabic)",
+    "Tag": "doi-Arab",
+    "Script": "Arabic",
+    "Writing direction": "right-to-left"
+  },
+  {
+    "Name": "Dogri (Devanagari)",
+    "Tag": "doi-Deva",
+    "Script": "Devanagari",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Dogri (Dogri)",
+    "Tag": "doi-Dogr",
+    "Script": "Dogri",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Dutch",
+    "Tag": "nl",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Dutch (Aruba)",
+    "Tag": "nl-AW",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Dutch (Belgium)",
+    "Tag": "nl-BE",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Dutch (Bonaire, Sint Eustatius and Saba)",
+    "Tag": "nl-BQ",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Dutch (Curaçao)",
+    "Tag": "nl-CW",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Dutch (Netherlands)",
+    "Tag": "nl-NL",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Dutch (Sint Maarten)",
+    "Tag": "nl-SX",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Dutch (Suriname)",
+    "Tag": "nl-SR",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Dyula (Arabic)",
+    "Tag": "dyu-Arab",
+    "Script": "Arabic",
+    "Writing direction": "right-to-left"
+  },
+  {
+    "Name": "Dyula (Latin)",
+    "Tag": "dyu-Latn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Dyula (N'Ko)",
+    "Tag": "dyu-Nkoo",
+    "Script": "N'Ko",
+    "Writing direction": "right-to-left"
+  },
+  {
+    "Name": "Dzongkha",
+    "Tag": "dz",
+    "Script": "Tibetan",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Eastern Kayah",
+    "Tag": "eky",
+    "Script": "Kayah Li",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "English",
+    "Tag": "en",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "English (Australia)",
+    "Tag": "en-AU",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "English (Canada)",
+    "Tag": "en-CA",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "English (India)",
+    "Tag": "en-IN",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "English (Ireland)",
+    "Tag": "en-IE",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "English (New Zealand)",
+    "Tag": "en-NZ",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "English (Philippines)",
+    "Tag": "en-PH",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "English (Singapore)",
+    "Tag": "en-SG",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "English (South Africa)",
+    "Tag": "en-ZA",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "English (United Kingdom)",
+    "Tag": "en-GB",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "English (USA)",
+    "Tag": "en-US",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Esperanto",
+    "Tag": "eo",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Estonian",
+    "Tag": "et",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Ewe",
+    "Tag": "ee-Latn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Falam Chin",
+    "Tag": "cfm-Latn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Faroese",
+    "Tag": "fo",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Fijian",
+    "Tag": "fj",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Filipino",
+    "Tag": "fil",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Finnish",
+    "Tag": "fi",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Fon",
+    "Tag": "fon-Latn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "French",
+    "Tag": "fr",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "French (Belgium)",
+    "Tag": "fr-BE",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "French (Cameroon)",
+    "Tag": "fr-CM",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "French (Canada)",
+    "Tag": "fr-CA",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "French (France)",
+    "Tag": "fr-FR",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "French (Ghana)",
+    "Tag": "fr-GH",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "French (Ivory Coast)",
+    "Tag": "fr-CI",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "French (Senegal)",
+    "Tag": "fr-SN",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "French (Switzerland)",
+    "Tag": "fr-CH",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Frisian",
+    "Tag": "fy",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Fula",
+    "Tag": "ff",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Ga",
+    "Tag": "gaa-Latn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Galician",
+    "Tag": "gl",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Ganda",
+    "Tag": "lg",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Garo (Bengali)",
+    "Tag": "grt-Beng",
+    "Script": "Bengali",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Garo (Latin)",
+    "Tag": "grt-Latn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Georgian",
+    "Tag": "ka",
+    "Script": "Mkhedruli and Mtavruli",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "German",
+    "Tag": "de",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "German (Austria)",
+    "Tag": "de-AT",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "German (Germany)",
+    "Tag": "de-DE",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "German (Switzerland)",
+    "Tag": "de-CH",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Gilbertese",
+    "Tag": "gil-Latn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Greek",
+    "Tag": "el",
+    "Script": "Greek",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Greenlandic",
+    "Tag": "kl",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Guarani",
+    "Tag": "gn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Gujarati",
+    "Tag": "gu",
+    "Script": "Gujarati",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Gusii (Arabic)",
+    "Tag": "guz-Arab",
+    "Script": "Arabic",
+    "Writing direction": "right-to-left"
+  },
+  {
+    "Name": "Gusii (Latin)",
+    "Tag": "guz-Latn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Haitian Creole",
+    "Tag": "ht",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Hakha Chin",
+    "Tag": "cnh-Latn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Hausa (Latin)",
+    "Tag": "ha-Latn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Hawaiian",
+    "Tag": "haw-Latn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Hazaragi",
+    "Tag": "haz",
+    "Script": "Arabic",
+    "Writing direction": "right-to-left"
+  },
+  {
+    "Name": "Hebrew",
+    "Tag": "he",
+    "Script": "Hebrew",
+    "Writing direction": "right-to-left"
+  },
+  {
+    "Name": "Herero",
+    "Tag": "hz",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Hiligaynon",
+    "Tag": "hil-Latn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Hindi (Devanagari)",
+    "Tag": "hi",
+    "Script": "Devanagari",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Hindi (Latin)",
+    "Tag": "hi-Latn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Hmong",
+    "Tag": "hmn",
+    "Script": "Undetermined",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Hungarian",
+    "Tag": "hu",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Icelandic",
+    "Tag": "is",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Igbo",
+    "Tag": "ig",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Ikwere",
+    "Tag": "ikw",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Ilocano",
+    "Tag": "ilo-Latn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Indonesian",
+    "Tag": "id",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Ingush",
+    "Tag": "inh",
+    "Script": "Cyrillic",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Irish",
+    "Tag": "ga",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Italian",
+    "Tag": "it",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Italian (Italy)",
+    "Tag": "it-IT",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Italian (Switzerland)",
+    "Tag": "it-CH",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Iu Mien",
+    "Tag": "ium-Latn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Japanese",
+    "Tag": "ja",
+    "Script": "Japanese",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Javanese",
+    "Tag": "jv",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Jola",
+    "Tag": "dyo-Latn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Juba Arabic (Latin)",
+    "Tag": "pga-Latn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Kabardian",
+    "Tag": "kbd-Cyrl",
+    "Script": "Cyrillic",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Kabyle",
+    "Tag": "kab",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Kanauji",
+    "Tag": "bjj-Deva",
+    "Script": "Devanagari",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Kannada",
+    "Tag": "kn",
+    "Script": "Kannada",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Kaonde",
+    "Tag": "kqn-Latn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Kapampangan",
+    "Tag": "pam",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Karen",
+    "Tag": "kar-Mymr",
+    "Script": "Burmese",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Kashmiri (Arabic)",
+    "Tag": "ks-Arab",
+    "Script": "Arabic",
+    "Writing direction": "right-to-left"
+  },
+  {
+    "Name": "Kashmiri (Devanagari)",
+    "Tag": "ks-Deva",
+    "Script": "Devanagari",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Kazakh",
+    "Tag": "kk",
+    "Script": "Cyrillic",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Khasi",
+    "Tag": "kha-Beng",
+    "Script": "Bengali",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Khmer",
+    "Tag": "km",
+    "Script": "Khmer",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Kiga",
+    "Tag": "cgg-Latn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Kikuyu",
+    "Tag": "ki-Latn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Kimbundu",
+    "Tag": "kmb-Latn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Kinyarwanda",
+    "Tag": "rw",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Kirundi",
+    "Tag": "rn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Komi",
+    "Tag": "kv",
+    "Script": "Cyrillic",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Konkani (Devanagari)",
+    "Tag": "kok",
+    "Script": "Devanagari",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Konkani (Latin)",
+    "Tag": "kok-Latn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Konzo",
+    "Tag": "koo-Latn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Korean",
+    "Tag": "ko",
+    "Script": "Korean",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Krio",
+    "Tag": "kri",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Kurdish (Kurmandji)",
+    "Tag": "kmr-Latn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Kurdish (Palewani)",
+    "Tag": "sdh-Arab",
+    "Script": "Arabic",
+    "Writing direction": "right-to-left"
+  },
+  {
+    "Name": "Kurdish (Sorani)",
+    "Tag": "ckb-Arab",
+    "Script": "Arabic",
+    "Writing direction": "right-to-left"
+  },
+  {
+    "Name": "Kwanyama",
+    "Tag": "kj-Latn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Kyrgyz",
+    "Tag": "ky",
+    "Script": "Cyrillic",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Kʼicheʼ",
+    "Tag": "quc-Latn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Lamba",
+    "Tag": "lam-Latn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Lango",
+    "Tag": "laj-Latn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Lao",
+    "Tag": "lo",
+    "Script": "Lao",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Latin",
+    "Tag": "la",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Latvian",
+    "Tag": "lv",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Lenje",
+    "Tag": "leh-Latn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Limburgish",
+    "Tag": "li",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Lingala",
+    "Tag": "ln",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Lithuanian",
+    "Tag": "lt",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Lozi",
+    "Tag": "loz",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Luba-Kasai",
+    "Tag": "lua-Latn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Luchazi",
+    "Tag": "lch-Latn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Luhya",
+    "Tag": "luy-Latn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Lunda",
+    "Tag": "lun-Latn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Luvale",
+    "Tag": "lue-Latn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Luxembourgish",
+    "Tag": "lb",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Maasai",
+    "Tag": "mas-Latn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Maca",
+    "Tag": "mca",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Macedonian",
+    "Tag": "mk",
+    "Script": "Cyrillic",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Madurese (Arabic)",
+    "Tag": "mad-Arab",
+    "Script": "Arabic",
+    "Writing direction": "right-to-left"
+  },
+  {
+    "Name": "Madurese (Javanese)",
+    "Tag": "mad-Java",
+    "Script": "Javanese",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Madurese (Latin)",
+    "Tag": "mad-Latn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Magahi",
+    "Tag": "mag-Deva",
+    "Script": "Devanagari",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Maithili",
+    "Tag": "mai",
+    "Script": "Devanagari",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Makhuwa",
+    "Tag": "vmw-Latn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Malagasy",
+    "Tag": "mg",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Malay",
+    "Tag": "ms",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Malay (Malaysia)",
+    "Tag": "ms-MY",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Malay (Singapore)",
+    "Tag": "ms-SG",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Malayalam",
+    "Tag": "ml",
+    "Script": "Malayalam",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Maltese",
+    "Tag": "mt",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Mam",
+    "Tag": "mam-Latn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Mandinka (Arabic)",
+    "Tag": "mnk-Arab",
+    "Script": "Arabic",
+    "Writing direction": "right-to-left"
+  },
+  {
+    "Name": "Mandinka (Latin)",
+    "Tag": "mnk-Latn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Mandinka (N'Ko)",
+    "Tag": "mnk-Nkoo",
+    "Script": "N'Ko",
+    "Writing direction": "right-to-left"
+  },
+  {
+    "Name": "Maori",
+    "Tag": "mi",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Marathi",
+    "Tag": "mr",
+    "Script": "Devanagari",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Mari",
+    "Tag": "mhr",
+    "Script": "Cyrillic",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Marshallese",
+    "Tag": "mh",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Meitei (Bengali)",
+    "Tag": "mni-Beng",
+    "Script": "Bengali",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Meitei (Latin)",
+    "Tag": "mni-Latn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Meitei (Meitei)",
+    "Tag": "mni-Mtei",
+    "Script": "Meitei",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Mizo",
+    "Tag": "lus-Latn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Mongolian",
+    "Tag": "mn",
+    "Script": "Cyrillic",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Montenegrin",
+    "Tag": "cnr-Latn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Mooré (Latin)",
+    "Tag": "mos-Latn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Mooré (N'Ko)",
+    "Tag": "mos-Nkoo",
+    "Script": "N'Ko",
+    "Writing direction": "right-to-left"
+  },
+  {
+    "Name": "Nagpuri",
+    "Tag": "sck-Deva",
+    "Script": "Devanagari",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Navaho",
+    "Tag": "nv-Latn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Ndonga",
+    "Tag": "ng-Latn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Nepali",
+    "Tag": "ne",
+    "Script": "Devanagari",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Nigerian Pidgin",
+    "Tag": "pcm",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Niuean",
+    "Tag": "niu",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Nkore",
+    "Tag": "nyn-Latn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Northern Ndebele",
+    "Tag": "nd",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Northern Sotho",
+    "Tag": "nso",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Norwegian",
+    "Tag": "no",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Norwegian (Bokmål)",
+    "Tag": "nb",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Norwegian (Nynorsk)",
+    "Tag": "nn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Nuer",
+    "Tag": "nus",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Nyoro",
+    "Tag": "nyo-Latn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Occitan",
+    "Tag": "oc",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Odia",
+    "Tag": "or",
+    "Script": "Odia",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Oromo",
+    "Tag": "om",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Ossetian",
+    "Tag": "os",
+    "Script": "Cyrillic",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Papiamento",
+    "Tag": "pap",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Papiamento (Aruba)",
+    "Tag": "pap-AW",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Papiamentu (Bonaire, Sint Eustatius and Saba)",
+    "Tag": "pap-BQ",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Papiamentu (Curaçao)",
+    "Tag": "pap-CW",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Pashto",
+    "Tag": "ps",
+    "Script": "Arabic",
+    "Writing direction": "right-to-left"
+  },
+  {
+    "Name": "Persian",
+    "Tag": "fa",
+    "Script": "Arabic",
+    "Writing direction": "right-to-left"
+  },
+  {
+    "Name": "Persian (Afghanistan) / Dari",
+    "Tag": "fa-AF",
+    "Script": "Arabic",
+    "Writing direction": "right-to-left"
+  },
+  {
+    "Name": "Persian (Iran)",
+    "Tag": "fa-IR",
+    "Script": "Arabic",
+    "Writing direction": "right-to-left"
+  },
+  {
+    "Name": "Pijin",
+    "Tag": "pis-Latn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Pitjantjatjara",
+    "Tag": "pjt-Latn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Pohnpeian",
+    "Tag": "pon-Latn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Polish",
+    "Tag": "pl",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Portuguese",
+    "Tag": "pt",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Portuguese (Brazil)",
+    "Tag": "pt-BR",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Portuguese (Portugal)",
+    "Tag": "pt-PT",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Pulaar (Adlam)",
+    "Tag": "fuc-Adlm",
+    "Script": "Adlam",
+    "Writing direction": "right-to-left"
+  },
+  {
+    "Name": "Pulaar (Arabic)",
+    "Tag": "fuc-Arab",
+    "Script": "Arabic",
+    "Writing direction": "right-to-left"
+  },
+  {
+    "Name": "Pulaar (Latin)",
+    "Tag": "fuc-Latn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Punjabi (Gurmukhi)",
+    "Tag": "pa",
+    "Script": "Gurmukhi",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Punjabi (Shahmukhi)",
+    "Tag": "pa-Arab",
+    "Script": "Arabic",
+    "Writing direction": "right-to-left"
+  },
+  {
+    "Name": "Qʼeqchiʼ",
+    "Tag": "kek-Latn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Rangi",
+    "Tag": "lag-Latn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Rohingya (Hanifi)",
+    "Tag": "rhg-Rohg",
+    "Script": "Hanifi Rohingya script",
+    "Writing direction": "right-to-left"
+  },
+  {
+    "Name": "Rohingya (Latin)",
+    "Tag": "rhg-Latn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Romanian",
+    "Tag": "ro",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Romanian (Moldova)",
+    "Tag": "ro-MD",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Romanian (Romania)",
+    "Tag": "ro-RO",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Rongmei (Latin)",
+    "Tag": "nbu-Latn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Rongmei (Meitei)",
+    "Tag": "nbu-Mtei",
+    "Script": "Meitei",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Russian",
+    "Tag": "ru",
+    "Script": "Cyrillic",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Russian (Belarus)",
+    "Tag": "ru-BY",
+    "Script": "Cyrillic",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Russian (Kazakhstan)",
+    "Tag": "ru-KZ",
+    "Script": "Cyrillic",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Russian (Russia)",
+    "Tag": "ru-RU",
+    "Script": "Cyrillic",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "S'gaw Karen (Burmese)",
+    "Tag": "ksw-Mymr",
+    "Script": "Burmese",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "S'gaw Karen (Latin)",
+    "Tag": "ksw-Latn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Sakha",
+    "Tag": "sah",
+    "Script": "Cyrillic",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Samoan",
+    "Tag": "sm",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Sango",
+    "Tag": "sg",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Sanskrit",
+    "Tag": "sa",
+    "Script": "Devanagari",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Santali (Bengali)",
+    "Tag": "sat-Beng",
+    "Script": "Bengali",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Santali (Latin)",
+    "Tag": "sat-Latn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Santali (Odia)",
+    "Tag": "sat-Orya",
+    "Script": "Odia",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Santali (Ol Chiki)",
+    "Tag": "sat-Olck",
+    "Script": "Ol Chiki",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Saraiki",
+    "Tag": "skr-Arab",
+    "Script": "Arabic",
+    "Writing direction": "right-to-left"
+  },
+  {
+    "Name": "Sardinian",
+    "Tag": "sc",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Scottish Gaelic",
+    "Tag": "gd-Latn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Serbian (Cyrillic)",
+    "Tag": "sr-Cyrl",
+    "Script": "Cyrillic",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Serbian (Latin)",
+    "Tag": "sr-Latn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Serer",
+    "Tag": "srr-Latn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Sesotho",
+    "Tag": "st",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Shan",
+    "Tag": "shn-Mymr",
+    "Script": "Burmese",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Shona",
+    "Tag": "sn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Sindhi",
+    "Tag": "sd",
+    "Script": "Arabic",
+    "Writing direction": "right-to-left"
+  },
+  {
+    "Name": "Sinhalese",
+    "Tag": "si",
+    "Script": "Sinhalese",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Slovak",
+    "Tag": "sk",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Slovenian",
+    "Tag": "sl",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Somali",
+    "Tag": "so",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Soninke",
+    "Tag": "snk",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Southern Ndebele",
+    "Tag": "nr",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Spanish",
+    "Tag": "es",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Spanish (Argentina)",
+    "Tag": "es-AR",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Spanish (Chile)",
+    "Tag": "es-CL",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Spanish (Colombia)",
+    "Tag": "es-CO",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Spanish (Guatemala)",
+    "Tag": "es-GT",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Spanish (Latin America)",
+    "Tag": "es-419",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Spanish (Mexico)",
+    "Tag": "es-MX",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Spanish (Nicaragua)",
+    "Tag": "es-NI",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Spanish (Peru)",
+    "Tag": "es-PE",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Spanish (Puerto Rico)",
+    "Tag": "es-PR",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Spanish (Spain)",
+    "Tag": "es-ES",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Spanish (USA)",
+    "Tag": "es-US",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Sundanese",
+    "Tag": "su",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Susu",
+    "Tag": "sus",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Swahili",
+    "Tag": "sw",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Swati",
+    "Tag": "ss",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Swedish",
+    "Tag": "sv",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Tachelhit (Shilha) (Arabic)",
+    "Tag": "shi-Arab",
+    "Script": "Arabic",
+    "Writing direction": "right-to-left"
+  },
+  {
+    "Name": "Tachelhit (Shilha) (Latin)",
+    "Tag": "shi-Latn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Tagalog",
+    "Tag": "tl",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Tahitian",
+    "Tag": "ty",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Tajik",
+    "Tag": "tg",
+    "Script": "Cyrillic",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Tamil",
+    "Tag": "ta",
+    "Script": "Tamil",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Tamil (India)",
+    "Tag": "ta-IN",
+    "Script": "Tamil",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Tamil (Malaysia)",
+    "Tag": "ta-MY",
+    "Script": "Tamil",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Tamil (Singapore)",
+    "Tag": "ta-SG",
+    "Script": "Tamil",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Tamil (Sri Lanka)",
+    "Tag": "ta-LK",
+    "Script": "Tamil",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Tatar",
+    "Tag": "tt",
+    "Script": "Cyrillic",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Tedim Chin",
+    "Tag": "ctd-Latn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Telugu",
+    "Tag": "te",
+    "Script": "Telugu",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Tetum",
+    "Tag": "tet",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Thai",
+    "Tag": "th",
+    "Script": "Thai",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Tibetan",
+    "Tag": "bo",
+    "Script": "Tibetan",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Tigrinya",
+    "Tag": "ti",
+    "Script": "Geʽez",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Tiwi",
+    "Tag": "tiw-Latn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Tonga",
+    "Tag": "toi-Latn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Tongan",
+    "Tag": "to",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Tooro",
+    "Tag": "ttj-Latn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Torres Strait Creole",
+    "Tag": "tcs-Latn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Tsonga",
+    "Tag": "ts",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Tswana",
+    "Tag": "tn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Turkish",
+    "Tag": "tr",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Turkmen",
+    "Tag": "tk",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Twi",
+    "Tag": "tw-Latn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Udmurt",
+    "Tag": "udm",
+    "Script": "Cyrillic",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Ukrainian",
+    "Tag": "uk",
+    "Script": "Cyrillic",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Urdu (Arabic)",
+    "Tag": "ur",
+    "Script": "Arabic",
+    "Writing direction": "right-to-left"
+  },
+  {
+    "Name": "Urdu (Arabic, India)",
+    "Tag": "ur-IN",
+    "Script": "Arabic",
+    "Writing direction": "right-to-left"
+  },
+  {
+    "Name": "Urdu (Arabic, Pakistan)",
+    "Tag": "ur-PK",
+    "Script": "Arabic",
+    "Writing direction": "right-to-left"
+  },
+  {
+    "Name": "Urdu (Latin)",
+    "Tag": "ur-Latn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Uyghur",
+    "Tag": "ug",
+    "Script": "Arabic",
+    "Writing direction": "right-to-left"
+  },
+  {
+    "Name": "Uzbek (Cyrillic)",
+    "Tag": "uz-Cyrl",
+    "Script": "Cyrillic",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Uzbek (Latin)",
+    "Tag": "uz-Latn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Venda",
+    "Tag": "ve",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Vietnamese",
+    "Tag": "vi",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Vlax Romani (Cyrillic)",
+    "Tag": "rmy-Cyrl",
+    "Script": "Cyrillic",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Vlax Romani (Latin)",
+    "Tag": "rmy-Latn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Waray",
+    "Tag": "war",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Warlpiri",
+    "Tag": "wbp-Latn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Welsh",
+    "Tag": "cy",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Western Arrernte",
+    "Tag": "are-Latn",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Wolof",
+    "Tag": "wo",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Xhosa",
+    "Tag": "xh",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Yiddish",
+    "Tag": "yi",
+    "Script": "Hebrew",
+    "Writing direction": "right-to-left"
+  },
+  {
+    "Name": "Yoruba",
+    "Tag": "yo",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  },
+  {
+    "Name": "Zulu",
+    "Tag": "zu",
+    "Script": "Latin",
+    "Writing direction": "left-to-right"
+  }
+]

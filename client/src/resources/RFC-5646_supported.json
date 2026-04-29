@@ -1,0 +1,118 @@
+[
+  {
+    "code": "ar-EG",
+    "name": "Arabic Egyptian",
+    "direction": "rtl"
+  },
+  { "code": "ar-SA", "name": "Arabic", "direction": "rtl" },
+  {
+    "code": "ar-MA",
+    "name": "Arabic Moroccan",
+    "direction": "rtl"
+  },
+  { "code": "zh-CN", "name": "Chinese Simplified", "direction": "ltr" },
+  { "code": "cs-CZ", "name": "Czech", "direction": "ltr" },
+  { "code": "da-DK", "name": "Danish", "direction": "ltr" },
+  { "code": "nl-NL", "name": "Dutch", "direction": "ltr" },
+  {
+    "code": "en-GB",
+    "name": "English",
+    "direction": "ltr"
+  },
+  {
+    "code": "en-AU",
+    "name": "English Australia",
+    "direction": "ltr"
+  },
+  {
+    "code": "en-CA",
+    "name": "English Canada",
+    "direction": "ltr"
+  },
+  {
+    "code": "en-IN",
+    "name": "English India",
+    "direction": "ltr"
+  },
+  {
+    "code": "en-IE",
+    "name": "English Ireland",
+    "direction": "ltr"
+  },
+  {
+    "code": "en-NZ",
+    "name": "English New Zealand",
+    "direction": "ltr"
+  },
+  {
+    "code": "en-SG",
+    "name": "English Singapore",
+    "direction": "ltr"
+  },
+  {
+    "code": "en-ZA",
+    "name": "English South Africa",
+    "direction": "ltr"
+  },
+  {
+    "code": "en-US",
+    "name": "English US",
+    "direction": "ltr"
+  },
+  { "code": "fr-FR", "name": "French", "direction": "ltr" },
+  {
+    "code": "fr-BE",
+    "name": "Belgian French",
+    "direction": "ltr"
+  },
+  {
+    "code": "fr-CA",
+    "name": "French Canada",
+    "direction": "ltr"
+  },
+  {
+    "code": "fr-CH",
+    "name": "French Swiss",
+    "direction": "ltr"
+  },
+  { "code": "de-DE", "name": "German", "direction": "ltr" },
+  { "code": "el-GR", "name": "Greek", "direction": "ltr" },
+  { "code": "hu-HU", "name": "Hungarian", "direction": "ltr" },
+  { "code": "id-ID", "name": "Indonesian", "direction": "ltr" },
+  { "code": "it-IT", "name": "Italian", "direction": "ltr" },
+  { "code": "ja-JP", "name": "Japanese", "direction": "ltr" },
+  { "code": "ko-KR", "name": "Korean", "direction": "ltr" },
+  { "code": "nb-NO", "name": "Norwegian Bokmål", "direction": "ltr" },
+  { "code": "pl-PL", "name": "Polish", "direction": "ltr" },
+  { "code": "pt-PT", "name": "Portuguese", "direction": "ltr" },
+  { "code": "ru-RU", "name": "Russian", "direction": "ltr" },
+  { "code": "es-ES", "name": "Spanish", "direction": "ltr" },
+  {
+    "code": "es-AR",
+    "name": "Spanish Argentina",
+    "direction": "ltr"
+  },
+  {
+    "code": "es-CO",
+    "name": "Spanish Colombia",
+    "direction": "ltr"
+  },
+  {
+    "code": "es-419",
+    "name": "Spanish Latin America",
+    "direction": "ltr"
+  },
+  {
+    "code": "es-MX",
+    "name": "Spanish Mexico",
+    "direction": "ltr"
+  },
+  {
+    "code": "es-US",
+    "name": "Spanish United States",
+    "direction": "ltr"
+  },
+  { "code": "sv-SE", "name": "Swedish", "direction": "ltr" },
+  { "code": "th-TH", "name": "Thai", "direction": "ltr" },
+  { "code": "tr-TR", "name": "Turkish", "direction": "ltr" }
+]

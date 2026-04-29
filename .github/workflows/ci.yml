@@ -1,0 +1,96 @@
+name: CI
+
+on:
+  push:
+    branches: [main, master, staging]
+  pull_request:
+    branches: [main, master, staging]
+
+jobs:
+  unit-tests:
+    name: Unit tests (no infra)
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        node-version: [20.x, 22.x]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Setup Node ${{ matrix.node-version }}
+        uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node-version }}
+          cache: npm
+      - name: Install dependencies
+        run: npm ci
+      - name: Run unit tests
+        run: npm test
+        env:
+          NODE_ENV: test
+
+  integration-tests:
+    name: Integration tests (Mongo + Redis)
+    runs-on: ubuntu-latest
+    services:
+      mongo:
+        image: mongo:6
+        ports: ['27017:27017']
+        options: >-
+          --health-cmd "mongosh --eval 'db.runCommand({ping:1})' --quiet"
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 5
+      redis:
+        image: redis:7
+        ports: ['6379:6379']
+        options: >-
+          --health-cmd "redis-cli ping"
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Setup Node 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20.x
+          cache: npm
+      - name: Install dependencies
+        run: npm ci
+      - name: Start backend in background
+        run: |
+          npm start &
+          # wait for /healthz to come up
+          for i in $(seq 1 60); do
+            if curl -fs http://localhost:5005/healthz > /dev/null; then
+              echo "backend up"
+              exit 0
+            fi
+            sleep 1
+          done
+          echo "backend never came up"
+          exit 1
+        env:
+          NODE_ENV: test
+          MOTHER_COMPANY_ID: 69ea54ce4fb876247f0c3b87
+          REDIS_URL: redis://localhost:6379
+          SESSION_SECRET: ci-test-session-secret-32-bytes-min
+          LLM_PROVIDER: gemini
+      - name: Run integration tests
+        run: npm run test:server
+        env:
+          TEST_BASE_URL: http://localhost:5005
+
+  audit:
+    name: npm audit (advisory)
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20.x
+          cache: npm
+      - run: npm ci
+      # Don't fail CI on this — advisory only until the long tail of
+      # transitive deps is bumped (see next_steps memory file).
+      - run: npm audit --audit-level=high || true

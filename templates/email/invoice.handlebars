@@ -1,0 +1,21 @@
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  </head>
+  <body>
+    <p>Your invoice for project 
+      <b>{{data.invoice.project.name}}</b> from <b>{{data.invoice.company.name}}</b> is available. Please find the PDF document attached with this email..</p>
+    <ul>
+      <li>Invoice Reference: {{data.invoice.reference}}</li>
+      <li>Invoice Date: {{dateFormat data.invoice.issueDate "MMM D, YYYY"}}</li>
+      <li>Invoice Amount: {{data.invoice.amount}}</li>
+      <li>Payment Due By: {{dateFormat data.invoice.dueDate "MMM D, YYYY"}}</li>
+      <li>Purchase Order: {{data.invoice.project.clientPO}}</li>
+    </ul>
+    <p>Feel free to reach out if you have any questions regarding the invoice or your project.</p>
+    <p>Sent using
+      <a href={{data.websiteURL}}>Mother_Company</a>
+    </p>
+  </body>
+</html>

@@ -1,0 +1,43 @@
+.no-cursor:hover {
+  cursor: default;
+}
+
+.file-name {
+  direction: ltr;
+  width: 270px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  overflow: hidden;
+  text-align: left;
+}
+
+.d-flex {
+  display: flex;
+}
+
+.drawer-list-item {
+  background-color: yellow;
+}
+
+#invoice-template {
+  background-color: white !important;
+}
+
+.profile-pic-input:hover {
+  cursor: pointer;
+}
+
+.profile-pic-input input:hover {
+  cursor: pointer;
+}
+
+input:hover[type="file"] {
+  cursor: pointer;
+}
+
+#getFile {
+  display: none;
+}
+#getFileLabel:hover {
+  cursor: pointer;
+}

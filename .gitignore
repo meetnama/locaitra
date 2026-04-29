@@ -1,0 +1,45 @@
+/node_modules
+/client/node_modules
+
+package-lock.json
+/client/package-lock.json
+
+# User uploads / intermediate processing — not for source control.
+# Keep the directory shape with .gitkeep so the app finds them on first run.
+/storage/uploads/local/*
+/storage/uploads/processed/*
+/storage/uploads/processing/*
+!/storage/uploads/local/.gitkeep
+!/storage/uploads/processed/.gitkeep
+!/storage/uploads/processing/.gitkeep
+
+
+/client/.env
+/.env
+/config/keys_dev.js
+/config/lochere-377101-f680a64912b0.json
+
+/.pnp
+.pnp.js
+
+# testing
+/client//coverage
+
+# production
+/client/build
+
+# misc
+/client/.DS_Store
+/client/.env.local
+/client/.env.development.local
+/client/.env.test.local
+/client/.env.production.local
+
+/client/npm-debug.log*
+/client/yarn-debug.log*
+/client/yarn-error.log*
+
+/client/README.md
+
+/Dockerfile
+.DS_Store
